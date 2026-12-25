@@ -1,0 +1,7 @@
+langgraph 
+langchain 
+langchain_openai
+langchain_community
+pydantic
+fastapi[all]
+uvicorn
